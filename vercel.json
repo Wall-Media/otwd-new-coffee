@@ -3,9 +3,246 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/blog/why-your-website-should-feel-like-you",
-      "destination": "/blog/your-website-should-feel-like-meeting-you",
-      "permanent": true
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/coffee",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/coffee",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-call",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-call",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/your-website-should-feel-like-meeting-you",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/your-website-should-feel-like-meeting-you",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/category/websites",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/category/websites",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/brand-voice",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/brand-voice",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/small-business",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/small-business",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/websites",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/tag/websites",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!sitemap\\.xml/?$|robots\\.txt/?$|assets/|privacy/?$).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!sitemap\\.xml/?$|robots\\.txt/?$|assets/|privacy/?$).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.offthewalldigital.com"
+        }
+      ],
+      "destination": "https://www.wallmedia.co.uk/digital",
+      "statusCode": 301
     }
   ]
 }
